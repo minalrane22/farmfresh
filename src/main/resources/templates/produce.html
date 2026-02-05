@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Produce - FarmFresh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://cdn.vectorstock.com/i/1000v/21/06/farm-fresh-label-vector-37722106.jpg" alt="FarmFresh Logo">
+                <h1>FarmFresh</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produce.html" class="active">Product</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#" id="cartLink"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Produce Section -->
+    <section class="menu-page">
+        <div class="container">
+            <div class="menu-header">
+                <h1>Our Fresh Produce</h1>
+                <p>Direct from local farms — healthy, organic, and sustainably grown.</p>
+            </div>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="fruits">Fruits</button>
+                <button class="filter-btn" data-category="vegetables">Vegetables</button>
+                <button class="filter-btn" data-category="dairy">Dairy</button>
+            </div>
+            
+            <div class="food-grid" id="menuFoods">
+                <!-- Sample Produce Cards -->
+                <div class="food-card" data-category="fruits">
+                    <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Fresh Apples">
+
+                    <div class="food-info">
+                        <h3>Organic Apples</h3>
+                        <p>Sweet, crisp, and pesticide-free apples from local farms.</p>
+                        <span class="price">$3.50 / lb</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="food-card" data-category="vegetables">
+                    <img src="images/pngtree-farm-fresh-carrots-with-lush-green-leaves-png-image_16594276.webp" alt="Farm Carrots">
+                    <div class="food-info">
+                        <h3>Farm Fresh Carrots</h3>
+                        <p>Rich in vitamins and flavor — perfect for salads and stews.</p>
+                        <span class="price">$2.00 / lb</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="food-card" data-category="dairy">
+                    <img src="https://png.pngtree.com/png-vector/20240920/ourlarge/pngtree-fresh-milk-png-image_13878875.png" alt="Organic Milk">
+                    <div class="food-info">
+                        <h3>Organic Whole Milk</h3>
+                        <p>Creamy, nutrient-rich milk from grass-fed cows.</p>
+                        <span class="price">$4.25 / gallon</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="food-card" data-category="fruits">
+                    <img src="https://png.pngtree.com/png-clipart/20241127/original/pngtree-fresh-banana-picture-material-download-png-image_17327912.png" alt="Bananas">
+                    <div class="food-info">
+                        <h3>Fresh Bananas</h3>
+                        <p>Sweet, potassium-rich bananas for daily energy.</p>
+                        <span class="price">$1.80 / lb</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="food-card" data-category="vegetables">
+                    <img src="https://png.pngtree.com/png-clipart/20250706/original/pngtree-heirloom-tomatoes-in-red-yellow-and-green-varieties-on-transparent-background-png-image_21233558.png" alt="Tomatoes">
+                    <div class="food-info">
+                        <h3>Heirloom Tomatoes</h3>
+                        <p>Juicy and naturally ripened tomatoes, perfect for cooking.</p>
+                        <span class="price">$2.75 / lb</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="food-card" data-category="dairy">
+                    <img src="https://png.pngtree.com/png-clipart/20230824/original/pngtree-various-types-of-cheese-with-tomatoes-picture-image_8386716.png" alt="Farm Cheese">
+                    <div class="food-info">
+                        <h3>Farm Cheese</h3>
+                        <p>Handcrafted cheese with a rich, creamy taste.</p>
+                        <span class="price">$5.00 / block</span>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <span class="close-btn" id="closeCart">&times;</span>
+            </div>
+            <div class="cart-body">
+                <div id="cartItems">
+                    <p class="empty-cart-message">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <h3>Total: $<span id="cartTotal">0.00</span></h3>
+                    </div>
+                    <button class="btn-primary checkout-btn" id="checkoutBtn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FarmFresh</h3>
+                    <p>Bringing nature’s best to your table since 2025.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produce.html">Produce</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Green Valley, FreshTown</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> hello@farmfresh.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FarmFresh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

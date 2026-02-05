@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Fresh</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script th:src="@{/css/script.js}"></script>
+    <!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="base :: layout(~{::body})">
+
+</head>
+<body>
+    <header>
+        <h1>Farm Fresh</h1>
+        <nav>
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/about}">About</a>
+            <a th:href="@{/produce}">Produce</a>
+            <a th:href="@{/contact}">Contact</a>
+            <a th:href="@{/login}">Login</a>
+        </nav>
+    </header>
+
+    <main th:insert="~{::body}"></main>
+
+    <footer>
+        <p>&copy; 2025 Farm Fresh. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FarmFresh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="https://cdn.vectorstock.com/i/1000v/21/06/farm-fresh-label-vector-37722106.jpg" alt="FarmFresh Logo">
+                <h1>FarmFresh</h1>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produce.html">Product</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#" id="cartLink"><i class="fas fa-shopping-cart"></i> <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-page">
+        <div class="container">
+            <div class="about-header">
+                <h1>About FarmFresh</h1>
+                <p>Learn more about our story and mission</p>
+            </div>
+            
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Founded in 2025, FarmFresh started with a simple goal: to bring the freshest, locally-grown produce directly to your table. From our small farm to your home, we are dedicated to providing wholesome, natural foods that nourish both body and soul.</p>
+                
+                <h2>Our Mission</h2>
+                <p>At FarmFresh, we believe in healthy living through fresh food. Our mission is to connect people with high-quality, farm-fresh produce, support local farmers, and promote sustainable practices that protect our environment for generations to come.</p>
+                
+                <h2>Quality Ingredients</h2>
+                <p>We carefully source all our fruits, vegetables, and farm products from trusted local farms. Each item is selected for freshness, flavor, and nutritional value to ensure our customers get the very best nature has to offer.</p>
+                
+                <h2>Our Team</h2>
+                <p>Our passionate team of farmers, growers, and delivery specialists work tirelessly to ensure you receive fresh produce with every order. We are committed to transparency, sustainability, and a love for all things fresh and natural.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <span class="close-btn" id="closeCart">&times;</span>
+            </div>
+            <div class="cart-body">
+                <div id="cartItems">
+                    <p class="empty-cart-message">Your cart is empty</p>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <h3>Total: $<span id="cartTotal">0.00</span></h3>
+                    </div>
+                    <button class="btn-primary checkout-btn" id="checkoutBtn">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FarmFresh</h3>
+                    <p>Delivering nature’s best to your table since 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produce.html">Produce</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Green Valley, FreshTown</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-envelope"></i> hello@farmfresh.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FarmFresh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

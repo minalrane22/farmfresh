@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logging Out - FarmFresh</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1504593811423-6dd665756598') no-repeat center center/cover;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    .overlay {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .logout-container {
+      position: relative;
+      z-index: 2;
+      background: rgba(0,0,0,0.4);
+      padding: 40px 60px;
+      border-radius: 15px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background-color: #c62828;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background-color: #b71c1c;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="logout-container">
+    <h1>Logging Out...</h1>
+    <p>You have been successfully logged out.</p>
+    <a href="start.html" class="btn">Go to Start Page</a>
+  </div>
+
+  <script>
+    // Simulate logout: remove stored login info
+    localStorage.removeItem('farmFreshUser'); // if you are storing login in localStorage
+
+    // Optional: Automatically redirect after 2 seconds
+    setTimeout(() => {
+      window.location.href = "start.html";
+    }, 2000);
+  </script>
+</body>
+</html>
